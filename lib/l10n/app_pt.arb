@@ -1,0 +1,484 @@
+{
+  "@@locale": "pt",
+  "appName": "ORBI",
+  "ok": "OK",
+  "cancel": "Cancelar",
+  "close": "Fechar",
+  "search": "Buscar",
+  "settings": "Configurações",
+  "delete": "Excluir",
+  "rename": "Renomear",
+  "copy": "Copiar",
+  "cut": "Recortar",
+  "paste": "Colar",
+  "open": "Abrir",
+  "more": "Mais",
+  "newWindow": "Nova janela",
+  "windows": "Janelas",
+  "window": "Janela",
+  "refresh": "Atualizar",
+  "sort": "Ordenar",
+  "sortBy": "Ordenar por",
+  "ascending": "Crescente",
+  "foldersFirst": "Pastas primeiro",
+  "showHidden": "Mostrar ocultos",
+  "viewAsList": "Ver em lista",
+  "viewAsGrid": "Ver em grade",
+  "filterHint": "Filtrar…",
+  "pressBackAgain": "Toque em voltar de novo para sair",
+  "selectedCount": "{count, plural, =1{1 selecionado} other{{count} selecionados}}",
+  "@selectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "permissionMessage": "Para gerenciar seus arquivos, o app precisa de acesso a todos os arquivos.\n\nO app não tem permissão de internet: nada do seu aparelho sai dele.",
+  "grantAccess": "Conceder acesso",
+  "taskDeleting": "Excluindo",
+  "taskTrashing": "Movendo para a lixeira",
+  "taskMoving": "Movendo",
+  "taskCopying": "Copiando",
+  "taskCompressing": "Compactando",
+  "taskExtracting": "Extraindo",
+  "errorIntoItself": "Não dá para colocar \"{name}\" dentro dele mesmo",
+  "@errorIntoItself": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "errorAlreadyExists": "Já existe: {name}",
+  "@errorAlreadyExists": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "nameEmpty": "Digite um nome",
+  "nameInvalid": "Nome inválido",
+  "nameSlash": "O nome não pode conter \"/\"",
+  "catImages": "Imagens",
+  "catMusic": "Música",
+  "catVideos": "Vídeos",
+  "catDocuments": "Documentos",
+  "catApks": "APKs",
+  "catArchives": "Compactados",
+  "other": "Outros",
+  "sortName": "Nome",
+  "sortSize": "Tamanho",
+  "sortDate": "Data",
+  "sortType": "Tipo",
+  "home": "Início",
+  "root": "Raiz",
+  "rootSlash": "Raiz /",
+  "recent": "Recentes",
+  "apps": "Aplicativos",
+  "trash": "Lixeira",
+  "analyzer": "Analisador",
+  "downloads": "Downloads",
+  "favorites": "Favoritos",
+  "library": "Biblioteca",
+  "tools": "Ferramentas",
+  "local": "Local",
+  "tagline": "Sem anúncios, sem rastreamento",
+  "itemsCopied": "{count, plural, =1{1 item copiado} other{{count} itens copiados}}. Abra a pasta de destino e toque em Colar.",
+  "@itemsCopied": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "itemsCut": "{count, plural, =1{1 item recortado} other{{count} itens recortados}}. Abra a pasta de destino e toque em Colar.",
+  "@itemsCut": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deleteOne": "Excluir \"{name}\"?",
+  "@deleteOne": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteMany": "Excluir {count} itens?",
+  "@deleteMany": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "moveToTrash": "Mover para a lixeira",
+  "movedToTrash": "Movido para a lixeira",
+  "deleted": "Excluído",
+  "renameFailed": "Não foi possível renomear: {error}",
+  "@renameFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "selectAll": "Selecionar tudo",
+  "share": "Compartilhar",
+  "compressZip": "Compactar (.zip)",
+  "compressAs": "Compactar como",
+  "defaultZipName": "Arquivos",
+  "created": "Criado: {name}",
+  "@created": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "extractHere": "Extrair aqui",
+  "extractedTo": "Extraído em {name}",
+  "@extractedTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "openAs": "Abrir como…",
+  "openAsTitle": "Abrir como",
+  "toggleFavorite": "Favoritar / desfavoritar",
+  "favoriteAdded": "Adicionado aos favoritos",
+  "favoriteRemoved": "Removido dos favoritos",
+  "openInNewWindow": "Abrir em nova janela",
+  "copyPath": "Copiar caminho",
+  "pathCopied": "Caminho copiado",
+  "properties": "Propriedades",
+  "someFailed": "Alguns itens falharam",
+  "itemExists": "O item já existe",
+  "itemExistsMessage": "\"{name}\" já existe no destino.",
+  "@itemExistsMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "applyToAll": "Fazer o mesmo para todos",
+  "skip": "Pular",
+  "keepBoth": "Manter os dois",
+  "replace": "Substituir",
+  "itemsCount": "{count, plural, =1{1 item} other{{count} itens}}",
+  "@itemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "propLocation": "Local",
+  "propType": "Tipo",
+  "folder": "Pasta",
+  "file": "Arquivo",
+  "propModified": "Modificado",
+  "propSize": "Tamanho",
+  "sizeWithBytes": "{size} ({bytes} bytes)",
+  "@sizeWithBytes": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      },
+      "bytes": {
+        "type": "int"
+      }
+    }
+  },
+  "calculating": "Calculando…",
+  "propContents": "Conteúdo",
+  "contentsValue": "{files, plural, =1{1 arquivo} other{{files} arquivos}}, {dirs, plural, =1{1 pasta} other{{dirs} pastas}}",
+  "@contentsValue": {
+    "placeholders": {
+      "files": {
+        "type": "int"
+      },
+      "dirs": {
+        "type": "int"
+      }
+    }
+  },
+  "analyzing": "Analisando o armazenamento…",
+  "summary": "Resumo",
+  "filesIn": "{count, plural, =1{1 arquivo} other{{count} arquivos}} em {path}",
+  "@filesIn": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "biggestFolders": "Maiores pastas",
+  "filesShort": "{count} arq.",
+  "@filesShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "biggestFiles": "Maiores arquivos",
+  "showSystemApps": "Mostrar apps do sistema",
+  "backupApk": "Backup do APK",
+  "shareApk": "Compartilhar APK",
+  "details": "Detalhes",
+  "uninstall": "Desinstalar",
+  "appCantOpen": "Este app não abre direto",
+  "backupSaved": "Backup salvo em Orbi/Backups",
+  "openFolderFailed": "Não foi possível abrir a pasta.\n{error}",
+  "@openFolderFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "newItem": "Novo",
+  "newFolder": "Nova pasta",
+  "newFile": "Novo arquivo",
+  "createFailed": "Não foi possível criar: {error}",
+  "@createFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "cancelled": "Cancelado",
+  "moved": "Movido",
+  "copied": "Copiado",
+  "emptyFolder": "Pasta vazia",
+  "yourFiles": "Seus arquivos",
+  "freeOnDevice": "{size} livres no aparelho",
+  "@freeOnDevice": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "searchDevice": "Buscar no aparelho",
+  "usedOfTotalFree": "{used} usados de {total} · {free} livres",
+  "@usedOfTotalFree": {
+    "placeholders": {
+      "used": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      },
+      "free": {
+        "type": "String"
+      }
+    }
+  },
+  "usedFreeOfTotal": "{used} usados · {free} livres de {total}",
+  "@usedFreeOfTotal": {
+    "placeholders": {
+      "used": {
+        "type": "String"
+      },
+      "free": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "freeOfTotal": "{free} livres de {total}",
+  "@freeOfTotal": {
+    "placeholders": {
+      "free": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "noFiles": "Nenhum arquivo",
+  "filesCount": "{count, plural, =1{1 arquivo} other{{count} arquivos}}",
+  "@filesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searching": "Procurando…",
+  "nothingFound": "Nada encontrado",
+  "searchHint": "Nome do arquivo (\"trecho exato\" entre aspas)",
+  "filters": "Filtros",
+  "all": "Tudo",
+  "searchingIn": "Buscando em {where}…",
+  "@searchingIn": {
+    "placeholders": {
+      "where": {
+        "type": "String"
+      }
+    }
+  },
+  "searchingDir": "Buscando: {name} ({count} pastas)",
+  "@searchingDir": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "resultsIn": "{count, plural, =1{1 resultado} other{{count} resultados}} em {where}",
+  "@resultsIn": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "where": {
+        "type": "String"
+      }
+    }
+  },
+  "deepSuffix": "(busca profunda)",
+  "stop": "Parar",
+  "searchEmptyHint": "Digite um nome ou escolha uma categoria",
+  "recentSearches": "Buscas recentes",
+  "clear": "Limpar",
+  "any": "Qualquer",
+  "today": "Hoje",
+  "lastWeek": "Última semana",
+  "lastMonth": "Último mês",
+  "lastYear": "Último ano",
+  "size": "Tamanho",
+  "modified": "Modificado",
+  "deepSearch": "Busca profunda",
+  "deepSearchHint": "Varre todas as pastas em vez de usar o índice do sistema. Mais lenta, encontra tudo.",
+  "includeHidden": "Incluir arquivos ocultos",
+  "includeSubfolders": "Incluir subpastas",
+  "appearance": "Aparência",
+  "theme": "Tema",
+  "language": "Idioma",
+  "systemLanguage": "Idioma do sistema",
+  "gridView": "Exibir em grade",
+  "thumbnails": "Miniaturas de imagens",
+  "files": "Arquivos",
+  "showHiddenFiles": "Mostrar arquivos ocultos",
+  "useTrash": "Usar lixeira",
+  "useTrashHint": "Itens excluídos vão para a lixeira e podem ser restaurados",
+  "clearSearchHistory": "Limpar histórico de buscas",
+  "historyCleared": "Histórico apagado",
+  "privacy": "Privacidade",
+  "noInternet": "Sem acesso à internet",
+  "noInternetHint": "A versão final do app não tem a permissão INTERNET. Não há anúncios, estatísticas nem envio de dados. Buscas, favoritos e preferências ficam só no aparelho.",
+  "about": "Sobre",
+  "aboutText": "Gerenciador de arquivos de código aberto, inspirado no ES File Explorer.",
+  "style": "Estilo",
+  "accentColor": "Cor de destaque",
+  "mode": "Modo",
+  "modeSystem": "Sistema",
+  "modeLight": "Claro",
+  "modeDark": "Escuro",
+  "previewStorage": "Armazenamento",
+  "orbiName": "ORBI",
+  "orbiDescription": "Azul-marinho espacial com violeta e ciano: a identidade visual do ORBI.",
+  "classicName": "Clássico ES",
+  "classicDescription": "Barra azul sólida e visual discreto, como o ES File Explorer.",
+  "expressiveName": "Material Expressive",
+  "expressiveDescription": "Cores vivas, formas arredondadas e tipografia marcante (Material 3 Expressive).",
+  "accentBlue": "Azul ES",
+  "accentViolet": "Violeta",
+  "accentGreen": "Verde",
+  "accentOrange": "Laranja",
+  "accentPink": "Rosa",
+  "accentTeal": "Turquesa",
+  "trashEmpty": "A lixeira está vazia",
+  "deletedOn": "Excluído em {date}",
+  "@deletedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "restoreCount": "Restaurar ({count})",
+  "@restoreCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "emptyTrash": "Esvaziar lixeira",
+  "restoredCount": "{count, plural, =1{1 item restaurado} other{{count} itens restaurados}}",
+  "@restoredCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deleteForever": "Excluir definitivamente",
+  "deleteForeverMessage": "{count, plural, =1{Excluir 1 item para sempre?} other{Excluir {count} itens para sempre?}} Não dá para desfazer.",
+  "@deleteForeverMessage": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "readFailed": "Não foi possível ler o arquivo:\n{error}",
+  "@readFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "unsupportedFormat": "Formato não suportado: {error}",
+  "@unsupportedFormat": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "openerImage": "Imagem",
+  "openerMedia": "Áudio / vídeo",
+  "openerText": "Texto",
+  "openerArchive": "Arquivo compactado",
+  "openerOther": "Outro app",
+  "noAppToOpen": "Nenhum app para abrir este arquivo ({error})",
+  "@noAppToOpen": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "fileTooLarge": "Arquivo grande demais para abrir aqui.",
+  "saved": "Salvo",
+  "unsavedChanges": "Alterações não salvas",
+  "leaveWithoutSaving": "Sair sem salvar?",
+  "leave": "Sair",
+  "readOnly": "Só leitura",
+  "edit": "Editar",
+  "save": "Salvar"
+}
