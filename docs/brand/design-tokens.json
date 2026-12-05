@@ -1,0 +1,62 @@
+{
+  "brand": {
+    "name": "ORBI",
+    "descriptor": "File Explorer",
+    "tagline": "Seus arquivos, em órbita.",
+    "personality": [
+      "simples",
+      "organizado",
+      "confiável",
+      "tecnológico"
+    ]
+  },
+  "color": {
+    "brand": {
+      "orbitViolet": "#8B7CFF",
+      "cosmicCyan": "#55D6E8"
+    },
+    "dark": {
+      "background": "#111522",
+      "surface": "#191E2D",
+      "surfaceVariant": "#242D42",
+      "textPrimary": "#F4F5FA",
+      "textSecondary": "#AAB2C7",
+      "outline": "#343B50"
+    },
+    "light": {
+      "background": "#F4F5FA",
+      "surface": "#FFFFFF",
+      "surfaceVariant": "#E9EBF5",
+      "textPrimary": "#171A29",
+      "textSecondary": "#62697C",
+      "outline": "#D9DCE8"
+    },
+    "semantic": {
+      "success": "#66D6A5",
+      "warning": "#F6C86A",
+      "danger": "#FF7185",
+      "info": "#55D6E8"
+    }
+  },
+  "typography": {
+    "display": "Manrope ExtraBold",
+    "headings": "Manrope SemiBold",
+    "body": "Roboto",
+    "technical": "JetBrains Mono",
+    "fallback": "sans-serif"
+  },
+  "shape": {
+    "smallRadiusDp": 10,
+    "mediumRadiusDp": 16,
+    "largeRadiusDp": 24,
+    "iconSafeZonePercent": 66
+  },
+  "spacingDp": {
+    "xs": 4,
+    "sm": 8,
+    "md": 16,
+    "lg": 24,
+    "xl": 32,
+    "xxl": 48
+  }
+}

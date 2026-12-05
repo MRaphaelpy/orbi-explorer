@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 390" role="img" aria-labelledby="title">
+<title id="title">ORBI stacked logo for dark backgrounds</title>
+<g transform="translate(52 0) scale(1)">
+  <circle cx="128" cy="128" r="66" fill="none" stroke="#8B7CFF" stroke-width="14"/>
+  <ellipse cx="128" cy="128" rx="111" ry="42" transform="rotate(-34 128 128)" fill="none" stroke="#55D6E8" stroke-width="8"/>
+  <circle cx="215" cy="65" r="12" fill="#55D6E8"/><circle cx="128" cy="128" r="20" fill="#F4F5FA"/>
+</g>
+<text x="180" y="300" fill="#F4F5FA" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="4">ORBI</text>
+<text x="180" y="340" fill="#AAB2C7" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="3">FILE EXPLORER</text>
+</svg>
