@@ -85,9 +85,13 @@ class LocalFileSystem implements FileSystemProvider {
     final sink = File(path).openWrite();
     try {
       await sink.addStream(data);
-    } finally {
-      await sink.close();
+    } catch (_) {
+      try {
+        await sink.close();
+      } on FileSystemException catch (_) {}
+      rethrow;
     }
+    await sink.close();
   }
 
   @override

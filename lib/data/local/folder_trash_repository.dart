@@ -46,19 +46,23 @@ class FolderTrashRepository implements TrashRepository {
       await Directory(trashDir).create(recursive: true);
       await File(p.join(trashDir, '.nomedia')).create();
       final index = await _readIndex(trashDir);
-      for (final path in group) {
-        final stat = await FileStat.stat(path);
-        final isDir = stat.type == FileSystemEntityType.directory;
-        final id = '${DateTime.now().microsecondsSinceEpoch}_${p.basename(path)}';
-        await _rename(path, p.join(trashDir, id), isDir);
-        index[id] = {
-          'original': path,
-          'deletedAt': DateTime.now().millisecondsSinceEpoch,
-          'isDir': isDir,
-          'size': isDir ? 0 : stat.size,
-        };
+      try {
+        for (final path in group) {
+          final stat = await FileStat.stat(path);
+          if (stat.type == FileSystemEntityType.notFound) continue;
+          final isDir = stat.type == FileSystemEntityType.directory;
+          final id = '${DateTime.now().microsecondsSinceEpoch}_${p.basename(path)}';
+          await _rename(path, p.join(trashDir, id), isDir);
+          index[id] = {
+            'original': path,
+            'deletedAt': DateTime.now().millisecondsSinceEpoch,
+            'isDir': isDir,
+            'size': isDir ? 0 : stat.size,
+          };
+        }
+      } finally {
+        await _writeIndex(trashDir, index);
       }
-      await _writeIndex(trashDir, index);
     }
   }
 

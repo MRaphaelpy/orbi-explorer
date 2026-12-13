@@ -35,11 +35,13 @@ class TransferService {
       for (final src in sources) {
         task.throwIfCancelled();
         if (move && p.dirname(src) == destDir) continue;
-        final target = await conflicts.resolve(p.join(destDir, p.basename(src)));
+        final natural = p.join(destDir, p.basename(src));
+        final target = natural == src
+            ? await uniquePath(_fs, destDir, p.basename(src))
+            : await conflicts.resolve(natural);
         if (target == null) continue;
         if (!(move && await _tryRename(src, target, task))) {
-          await _copyTree(src, target, task, conflicts);
-          if (move) await _fs.delete(src);
+          await _copyTree(src, target, task, conflicts, move: move);
         }
         touched.addAll([src, target]);
       }
@@ -70,7 +72,7 @@ class TransferService {
     }
   }
 
-  Future<void> _copyTree(String src, String target, FileTask task, _ConflictPolicy conflicts) async {
+  Future<void> _copyTree(String src, String target, FileTask task, _ConflictPolicy conflicts, {bool move = false}) async {
     task.throwIfCancelled();
     final entry = await _fs.stat(src);
     if (entry == null) return;
@@ -79,8 +81,9 @@ class TransferService {
       task.doneItems++;
       for (final child in await _fs.list(src, showHidden: true)) {
         final childTarget = await conflicts.resolve(p.join(target, child.name));
-        if (childTarget != null) await _copyTree(child.path, childTarget, task, conflicts);
+        if (childTarget != null) await _copyTree(child.path, childTarget, task, conflicts, move: move);
       }
+      if (move && (await _fs.list(src, showHidden: true)).isEmpty) await _fs.delete(src);
     } else {
       task
         ..current = entry.name
@@ -101,6 +104,7 @@ class TransferService {
         rethrow;
       }
       await _fs.setModified(target, entry.modified);
+      if (move) await _fs.delete(src);
       task.doneItems++;
     }
   }
