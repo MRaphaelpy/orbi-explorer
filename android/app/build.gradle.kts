@@ -44,7 +44,6 @@ android {
 
     buildTypes {
         release {
-            // Without android/key.properties (e.g. a fresh clone), release builds fall back to the debug key.
             signingConfig = signingConfigs.findByName("release") ?: signingConfigs.getByName("debug")
         }
     }
