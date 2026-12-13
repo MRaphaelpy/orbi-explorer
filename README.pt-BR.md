@@ -9,6 +9,7 @@
 
 Um gerenciador de arquivos rápido e privado para Android. **Sem anúncios, sem rastreamento, sem internet.**
 
+[![CI](https://github.com/MRaphaelpy/orbi-explorer/actions/workflows/ci.yml/badge.svg)](https://github.com/MRaphaelpy/orbi-explorer/actions/workflows/ci.yml)
 [![Licença: GPL-3.0](https://img.shields.io/badge/licen%C3%A7a-GPL--3.0-8B7CFF)](LICENSE)
 ![Flutter 3.47](https://img.shields.io/badge/Flutter-3.47-55D6E8?logo=flutter&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-111522?logo=android&logoColor=55D6E8)
