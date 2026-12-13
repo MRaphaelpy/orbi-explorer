@@ -31,16 +31,16 @@ and preferences never leave the device.
 <div align="center">
 <table>
   <tr>
-    <td align="center"><img src="docs/screenshots/home-classic.png" width="200" alt="Home, Classic ES theme"><br><sub>Home · Classic ES</sub></td>
-    <td align="center"><img src="docs/screenshots/home-expressive.png" width="200" alt="Home, Material Expressive theme"><br><sub>Home · Material Expressive</sub></td>
-    <td align="center"><img src="docs/screenshots/browser.png" width="200" alt="Folder view"><br><sub>Folders</sub></td>
+    <td align="center"><img src="docs/screenshots/home.png" width="200" alt="Home screen"><br><sub>Home</sub></td>
     <td align="center"><img src="docs/screenshots/drawer.png" width="200" alt="Side menu"><br><sub>Side menu</sub></td>
+    <td align="center"><img src="docs/screenshots/browser.png" width="200" alt="Folder with thumbnails"><br><sub>Folders</sub></td>
+    <td align="center"><img src="docs/screenshots/search.png" width="200" alt="Search results"><br><sub>Search</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/search.png" width="200" alt="Search"><br><sub>Search</sub></td>
-    <td align="center"><img src="docs/screenshots/apps.png" width="200" alt="App manager"><br><sub>App manager</sub></td>
+    <td align="center"><img src="docs/screenshots/viewer.png" width="200" alt="Image viewer"><br><sub>Image viewer</sub></td>
     <td align="center"><img src="docs/screenshots/analyzer.png" width="200" alt="Storage analyzer"><br><sub>Storage analyzer</sub></td>
-    <td align="center"><img src="docs/screenshots/themes.png" width="200" alt="Theme settings"><br><sub>Themes</sub></td>
+    <td align="center"><img src="docs/screenshots/settings.png" width="200" alt="Settings"><br><sub>Settings</sub></td>
+    <td align="center"><img src="docs/screenshots/themes.png" width="200" alt="Theme picker"><br><sub>Themes</sub></td>
   </tr>
 </table>
 </div>

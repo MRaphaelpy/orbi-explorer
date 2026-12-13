@@ -1,20 +1,23 @@
 # Capturas de tela
 
-Coloque aqui as imagens usadas nos READMEs, em PNG e com estes nomes:
+Imagens usadas nos READMEs. Foram tiradas no tema ORBI, em modo escuro, com a barra de status
+e a de navegação recortadas e arquivos de exemplo no lugar de arquivos pessoais.
 
 | Arquivo | Tela |
 |---|---|
-| `home-classic.png` | Tela inicial no tema Clássico ES |
-| `home-expressive.png` | Tela inicial no tema Material Expressive |
-| `browser.png` | Uma pasta com arquivos (de preferência com miniaturas) |
-| `drawer.png` | Menu lateral aberto |
+| `home.png` | Tela inicial |
+| `drawer.png` | Menu lateral |
+| `browser.png` | Pasta com miniaturas |
 | `search.png` | Busca com resultados |
-| `apps.png` | Gerenciador de apps |
+| `viewer.png` | Visualizador de imagens |
 | `analyzer.png` | Analisador de armazenamento |
-| `themes.png` | Configurações de tema |
+| `settings.png` | Configurações |
+| `themes.png` | Escolha de tema |
 
-Dicas:
-- Tire todas no mesmo aparelho, para terem o mesmo tamanho.
-- Use pastas e arquivos de exemplo: nada de nomes, fotos ou apps pessoais.
-- Para tirar pelo computador com o celular conectado:
-  `adb exec-out screencap -p > docs/screenshots/home-classic.png`
+Para tirar um print novo com o celular conectado e recortar as barras do sistema:
+
+```sh
+adb exec-out screencap -p > raw.png
+adb shell dumpsys window | grep -E 'type=(statusBars|navigationBars).*frame'
+magick raw.png -crop LARGURAxALTURA+0+TOPO +repage docs/screenshots/nome.png
+```

@@ -31,16 +31,16 @@ e preferências nunca saem do aparelho.
 <div align="center">
 <table>
   <tr>
-    <td align="center"><img src="docs/screenshots/home-classic.png" width="200" alt="Início, tema Clássico ES"><br><sub>Início · Clássico ES</sub></td>
-    <td align="center"><img src="docs/screenshots/home-expressive.png" width="200" alt="Início, tema Material Expressive"><br><sub>Início · Material Expressive</sub></td>
-    <td align="center"><img src="docs/screenshots/browser.png" width="200" alt="Lista de pastas"><br><sub>Pastas</sub></td>
+    <td align="center"><img src="docs/screenshots/home.png" width="200" alt="Tela inicial"><br><sub>Início</sub></td>
     <td align="center"><img src="docs/screenshots/drawer.png" width="200" alt="Menu lateral"><br><sub>Menu lateral</sub></td>
+    <td align="center"><img src="docs/screenshots/browser.png" width="200" alt="Pasta com miniaturas"><br><sub>Pastas</sub></td>
+    <td align="center"><img src="docs/screenshots/search.png" width="200" alt="Resultados da busca"><br><sub>Busca</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/search.png" width="200" alt="Busca"><br><sub>Busca</sub></td>
-    <td align="center"><img src="docs/screenshots/apps.png" width="200" alt="Gerenciador de apps"><br><sub>Gerenciador de apps</sub></td>
+    <td align="center"><img src="docs/screenshots/viewer.png" width="200" alt="Visualizador de imagens"><br><sub>Visualizador</sub></td>
     <td align="center"><img src="docs/screenshots/analyzer.png" width="200" alt="Analisador de armazenamento"><br><sub>Analisador</sub></td>
-    <td align="center"><img src="docs/screenshots/themes.png" width="200" alt="Configurações de tema"><br><sub>Temas</sub></td>
+    <td align="center"><img src="docs/screenshots/settings.png" width="200" alt="Configurações"><br><sub>Configurações</sub></td>
+    <td align="center"><img src="docs/screenshots/themes.png" width="200" alt="Escolha de tema"><br><sub>Temas</sub></td>
   </tr>
 </table>
 </div>
