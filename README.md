@@ -29,6 +29,7 @@ and preferences never leave the device.
 ## Screenshots
 
 <div align="center">
+<h3>ORBI theme (default)</h3>
 <table>
   <tr>
     <td align="center"><img src="docs/screenshots/home.png" width="200" alt="Home screen"><br><sub>Home</sub></td>
@@ -41,6 +42,18 @@ and preferences never leave the device.
     <td align="center"><img src="docs/screenshots/analyzer.png" width="200" alt="Storage analyzer"><br><sub>Storage analyzer</sub></td>
     <td align="center"><img src="docs/screenshots/settings.png" width="200" alt="Settings"><br><sub>Settings</sub></td>
     <td align="center"><img src="docs/screenshots/themes.png" width="200" alt="Theme picker"><br><sub>Themes</sub></td>
+  </tr>
+</table>
+</div>
+
+<div align="center">
+<h3>Material Expressive theme</h3>
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/home-expressive.png" width="200" alt="Home screen, Material Expressive theme"><br><sub>Home</sub></td>
+    <td align="center"><img src="docs/screenshots/drawer-expressive.png" width="200" alt="Side menu, Material Expressive theme"><br><sub>Side menu</sub></td>
+    <td align="center"><img src="docs/screenshots/settings-expressive.png" width="200" alt="Settings, Material Expressive theme"><br><sub>Settings</sub></td>
+    <td align="center"><img src="docs/screenshots/themes-expressive.png" width="200" alt="Theme picker with accent colors"><br><sub>Themes and accent colors</sub></td>
   </tr>
 </table>
 </div>

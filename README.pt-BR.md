@@ -29,6 +29,7 @@ e preferências nunca saem do aparelho.
 ## Capturas de tela
 
 <div align="center">
+<h3>Tema ORBI (padrão)</h3>
 <table>
   <tr>
     <td align="center"><img src="docs/screenshots/home.png" width="200" alt="Tela inicial"><br><sub>Início</sub></td>
@@ -41,6 +42,18 @@ e preferências nunca saem do aparelho.
     <td align="center"><img src="docs/screenshots/analyzer.png" width="200" alt="Analisador de armazenamento"><br><sub>Analisador</sub></td>
     <td align="center"><img src="docs/screenshots/settings.png" width="200" alt="Configurações"><br><sub>Configurações</sub></td>
     <td align="center"><img src="docs/screenshots/themes.png" width="200" alt="Escolha de tema"><br><sub>Temas</sub></td>
+  </tr>
+</table>
+</div>
+
+<div align="center">
+<h3>Tema Material Expressive</h3>
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/home-expressive.png" width="200" alt="Tela inicial, tema Material Expressive"><br><sub>Início</sub></td>
+    <td align="center"><img src="docs/screenshots/drawer-expressive.png" width="200" alt="Menu lateral, tema Material Expressive"><br><sub>Menu lateral</sub></td>
+    <td align="center"><img src="docs/screenshots/settings-expressive.png" width="200" alt="Configurações, tema Material Expressive"><br><sub>Configurações</sub></td>
+    <td align="center"><img src="docs/screenshots/themes-expressive.png" width="200" alt="Escolha de tema com cores de destaque"><br><sub>Temas e cores de destaque</sub></td>
   </tr>
 </table>
 </div>
