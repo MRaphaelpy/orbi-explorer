@@ -45,7 +45,18 @@ jobs:
             echo "::error::Missing signing secrets: ANDROID_KEYSTORE_BASE64, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS."
             exit 1
           fi
-          echo "$KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/upload.jks"
+          if ! printf '%s' "$KEYSTORE_BASE64" | tr -cd 'A-Za-z0-9+/=' | base64 --decode > "$RUNNER_TEMP/upload.jks"; then
+            echo "::error::ANDROID_KEYSTORE_BASE64 is not valid base64. Copy the whole output of: base64 -w0 orbi-upload.jks"
+            exit 1
+          fi
+          if ! keytool -list -keystore "$RUNNER_TEMP/upload.jks" -storepass "$KEYSTORE_PASSWORD" > /dev/null 2>&1; then
+            echo "::error::The keystore could not be opened. ANDROID_KEYSTORE_BASE64 is incomplete or ANDROID_KEYSTORE_PASSWORD is wrong."
+            exit 1
+          fi
+          if ! keytool -list -keystore "$RUNNER_TEMP/upload.jks" -storepass "$KEYSTORE_PASSWORD" -alias "$KEY_ALIAS" > /dev/null 2>&1; then
+            echo "::error::The keystore has no key named by ANDROID_KEY_ALIAS. It should be orbi-upload."
+            exit 1
+          fi
           {
             echo "storeFile=$RUNNER_TEMP/upload.jks"
             echo "storePassword=$KEYSTORE_PASSWORD"
